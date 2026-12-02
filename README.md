@@ -7,6 +7,8 @@ text, a slate and ochre wash for the highlights, and four original watercolour
 landscapes in 4K. Each landscape hides one small piece of magic, washes onto
 the paper in its intro, and gently breathes in a seamless loop.
 
+![Aquarelle on the desktop](preview.png)
+
 ![Lake](backgrounds/1-lake.jpg)
 
 | Moor | Fjord | Estuary |
