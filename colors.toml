@@ -1,0 +1,37 @@
+# Aquarelle: a watercolour on cold-press paper.
+# Ink and slate washes, ochre and sand, on warm white paper.
+mode = "light"
+
+accent = "#48668b"
+selection = "#d9d1c2"
+muted = "#8f9297"
+
+background = "#f1ece2"
+dark_background = "#e8e1d4"
+darker_background = "#ddd5c6"
+lighter_background = "#e4ddcf"
+
+foreground = "#2d3440"
+dark_foreground = "#6c7380"
+light_foreground = "#4a5260"
+bright_foreground = "#151a21"
+
+red = "#a8432f"
+yellow = "#8a6416"
+orange = "#a5582a"
+green = "#4f6b3a"
+cyan = "#2f6f73"
+blue = "#3f6491"
+magenta = "#8a4f7d"
+brown = "#6e4c2e"
+
+bright_red = "#c0563f"
+bright_yellow = "#a37a24"
+bright_green = "#62804a"
+bright_cyan = "#3d868a"
+bright_blue = "#5279a8"
+bright_magenta = "#a2648f"
+
+# Slate wash into ochre and back, so it turns without a seam.
+hyprland_active_border = "rgba(48668bff) rgba(8aa6c8ff) rgba(c9a15aff) rgba(8a6416ff) rgba(48668bff) 45deg"
+hyprland_inactive_border = "rgba(d4ccbccc) rgba(c8bfaecc) 45deg"

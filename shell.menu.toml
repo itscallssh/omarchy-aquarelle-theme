@@ -1,0 +1,13 @@
+# Aquarelle: a sheet of watercolour paper edged in a slate and ochre wash.
+background                = "#f1ece2"
+background-alpha          = 1.0
+text                      = "#2d3440"
+border                    = "rgba(48668bff) rgba(8aa6c8ff) rgba(c9a15aff) rgba(8a6416ff) rgba(48668bff) 45deg"
+border-alpha              = 1.0
+scrim                     = "#2d3440"
+scrim-alpha               = 0.25
+selected-background       = "#48668b"
+selected-background-alpha = 0.14
+selected-text             = "#2f4c70"
+selected-border           = "rgba(48668bff) rgba(8aa6c8ff) rgba(c9a15aff) rgba(8a6416ff) rgba(48668bff) 45deg"
+selected-border-alpha     = 0.55
