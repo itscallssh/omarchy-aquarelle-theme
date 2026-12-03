@@ -22,11 +22,7 @@ the paper in its intro, and gently breathes in a seamless loop.
   terminal: burnt sienna, sap green, raw umber, ochre, indigo, heather and
   teal. Text reads at 10:1 on the paper, and every colour at 3:1 or better.
 - **Wash border**: the focused window's border runs from slate to pale wash,
-  ochre and raw umber and back, and flows slowly around the window, once every
-  ten seconds. A soft wash of the same colours bleeds out behind it, with the
-  faint darker line a wash leaves as it dries.
-- **Brush motion**: windows settle like a brush lifting off the paper, close
-  with a short fade, and workspaces slide with a soft fade.
+  ochre and raw umber and back.
 - **Shell**: menus, the launcher and the lock screen are sheets of paper edged
   in the same wash.
 - **Backgrounds**: four watercolour landscapes, all 3840x2160, each with a 4K
@@ -55,21 +51,13 @@ rm -rf ~/.config/omarchy/themes/aquarelle/.git
 omarchy theme set aquarelle
 ```
 
-The flowing border, wash, and window motion live in `hyprland.lua`. Omarchy
-drops a theme's Lua when the theme is installed with
-`omarchy theme install <git url>`, so install it as above. Installed from git,
-Aquarelle still has its palette, borders, shell, backgrounds, intros and loops,
-but the border stands still.
-
 ## Notes
 
 - An intro plays at login, when you switch to Aquarelle, and when you pick one
-  of its backgrounds. Appearance > Animations turns intros, loops and the
-  flowing border off; `omarchy theme bg intro toggle` turns intros off on
+  of its backgrounds. Appearance > Animations turns intros and loops
+  off; `omarchy theme bg intro toggle` turns intros off on
   their own.
 - Omarchy pauses the background loops on battery by itself.
-- Needs Hyprland 0.57 or newer for the drying line (`decoration.glow`) and the
-  turning wash.
 
 ## License
 
